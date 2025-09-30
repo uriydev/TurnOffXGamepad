@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "oFGtEzqZ13U=",
+  "success": true,
+  "projectFilePath": "C:\\_code\\_temp\\00_trash\\TurnOffXGamepad\\TurnOffXGamepad\\TurnOffXGamepad.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\monst\\.nuget\\packages\\system.codedom\\10.0.0-rc.1.25451.107\\system.codedom.10.0.0-rc.1.25451.107.nupkg.sha512",
+    "C:\\Users\\monst\\.nuget\\packages\\system.management\\10.0.0-rc.1.25451.107\\system.management.10.0.0-rc.1.25451.107.nupkg.sha512"
+  ],
+  "logs": []
+}

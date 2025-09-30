@@ -1,0 +1,67 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "TurnOffXGamepad/1.0.0": {
+        "dependencies": {
+          "System.Management": "10.0.0-rc.1.25451.107"
+        },
+        "runtime": {
+          "TurnOffXGamepad.dll": {}
+        }
+      },
+      "System.CodeDom/10.0.0-rc.1.25451.107": {
+        "runtime": {
+          "lib/net9.0/System.CodeDom.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.45207"
+          }
+        }
+      },
+      "System.Management/10.0.0-rc.1.25451.107": {
+        "dependencies": {
+          "System.CodeDom": "10.0.0-rc.1.25451.107"
+        },
+        "runtime": {
+          "lib/net9.0/System.Management.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.45207"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net9.0/System.Management.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.45207"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TurnOffXGamepad/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.CodeDom/10.0.0-rc.1.25451.107": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BYvRtT5CaxlnEkWEfoztQkLMlrMpt1n8hIf1AkBgq7TkGXLfZGegDKPLTbxOxVLaJuSgovjrj4Dfsr3C9jNZLg==",
+      "path": "system.codedom/10.0.0-rc.1.25451.107",
+      "hashPath": "system.codedom.10.0.0-rc.1.25451.107.nupkg.sha512"
+    },
+    "System.Management/10.0.0-rc.1.25451.107": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PmKytBRH0ulIUJbPqMMYNQAoBprssHWmty8xc4si9xeCja4noScqfcoNA4jMTLnVfUYogs/ehlI6iwmoTldgbg==",
+      "path": "system.management/10.0.0-rc.1.25451.107",
+      "hashPath": "system.management.10.0.0-rc.1.25451.107.nupkg.sha512"
+    }
+  }
+}
